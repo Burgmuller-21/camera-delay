@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camera Delay</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<video id="camera" playsinline></video>
+
+<canvas id="output"></canvas>
+
+<div id="controls">
+
+<label>
+Delay (seconds)
+<input id="delayInput" type="number" value="3" min="1" max="20">
+</label>
+
+<div class="buttons">
+
+<button id="startBtn">Start</button> <button id="stopBtn">Stop</button>
+
+<button id="switchBtn">Switch Camera</button>
+
+<button id="recordBtn">Start Recording</button> <button id="stopRecordBtn">Stop Recording</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
